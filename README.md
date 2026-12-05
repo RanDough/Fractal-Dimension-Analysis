@@ -2,6 +2,7 @@
 
 A quantitative signal-processing study for my Mechanic 2 class.
 <br>We investigated whether the fractal geometry of speech waveforms can differentiate **natural human speech**, **voice-changer audio**, and **AI-generated speech**.
+
 <br>The algorithm was benchmarked against theoretical coloured noise baselines (White, Pink, and Brown noise) to verify results accuracy.
 
 ---
@@ -40,3 +41,39 @@ A quantitative signal-processing study for my Mechanic 2 class.
 | | 2 | `3.19` | `3.05` | **`3.57`** | Sustained sibilant noise |
 
 ### 2. Spectral & Time-Domain Visualizations
+
+#### Log-Log Power Spectral Density (Phonetic Slice Comparison)
+![Log-Log PSD Comparison](Results/Phonetics/Dog/Segments/PSD_Slice_1.png)
+
+#### Time-Domain Waveform Overlay
+![Time-Domain Waveforms](Results/Phonetics/Dog/Time_Domain_Waveforms.png)
+
+#### Colored Noise Baseline Verification
+| Brown Noise PSD | Pink Noise PSD | White Noise PSD |
+| :---: | :---: | :---: |
+| ![Brown PSD](Results/Brown_White%20Noise/Brown_PSD.png) | ![Pink PSD](Results/Brown_White%20Noise/Pink_PSD.png) | ![White PSD](Results/Brown_White%20Noise/White_PSD.png) |
+
+---
+
+## Repository Structure
+
+```text
+├── Dimension_Analysis.ipynb   # Main Jupyter notebook with code, tables, and inline plots
+├── Results/                   # Exported CSV metrics (Dimensions.csv) and PSD plots
+│   ├── Phonetics/             # Onset-sliced word comparisons (Human vs. VC vs. AI)
+│   ├── Voice/                 # Fixed-window continuous voice comparisons
+│   └── Brown_White Noise/     # Synthetic noise baseline verification
+├── README.md                  # Project overview and summary findings
+└── requirements.txt           # Project module requirements
+```
+
+## Quick Start
+```python
+git clone https://github.com/RanDough/Fractal-Dimension-Analysis
+cd Fractal-Dimension-Analysis
+pip install -r requirements.txt
+jupyter notebook Dimension_Analysis.ipynb
+```
+
+## License
+MIT License - see [LICENSE](License) file for details
