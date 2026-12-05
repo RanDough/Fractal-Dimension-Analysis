@@ -60,9 +60,11 @@ A quantitative signal-processing study for my Mechanic 2 class.
 ```text
 ├── Dimension_Analysis.ipynb   # Main Jupyter notebook with code, tables, and inline plots
 ├── Results/                   # Exported CSV metrics (Dimensions.csv) and PSD plots
+│   ├── Brown_White Noise/     # Synthetic noise baseline verification
 │   ├── Phonetics/             # Onset-sliced word comparisons (Human vs. VC vs. AI)
-│   ├── Voice/                 # Fixed-window continuous voice comparisons
-│   └── Brown_White Noise/     # Synthetic noise baseline verification
+│   └── Voice/                 # Fixed-window continuous voice comparisons
+├── Sounds                     # Sound Samples used in the Project
+├── LICENSE                    # Copyright license for the project
 ├── README.md                  # Project overview and summary findings
 └── requirements.txt           # Project module requirements
 ```
